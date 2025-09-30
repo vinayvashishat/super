@@ -1,0 +1,1 @@
+print("i'm rich person in india")
